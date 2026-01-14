@@ -2,52 +2,601 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Task 1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Belle Cuisine | Michelin-Starred French Restaurant</title>
+    <meta name="description" content="Experience fine dining at La Belle Cuisine, a Michelin-starred French restaurant offering exquisite cuisine in an elegant setting.">
+    <meta name="keywords" content="fine dining, French restaurant, Michelin star, gourmet food, luxury restaurant">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/restaurant-.png">
 </head>
 <body>
-    <h1>Welcome to Shubham kumar's Webpage</h1>
-    <p>This is a paragraph introducing HTML basics.</p>
-    <h2>HTML List</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>React.Js</li>
-        <li>Mongo DB</li>
-        <li>Spring Boot</li>
-    </ul>
-    <h2>Table</h2>
-    <table border="1">
-        <tr>
-            <th>Sl.No.</th>
-            <th>Duration</th>
-        </tr>
-        <tr>
-            <td>1.</td>
-            <td>Web Development</td>
-        </tr>
-        <tr>
-            <td>2.</td>
-            <td>Full Stack</td>
-        </tr>
-        <tr>
-            <td>3.</td>
-            <td>Java Backend Developer</td>
-        </tr>
-    </table>
-    <h2>Form Example</h2>
-    <form>
-        <label>Name:</label>
-        <input type="text" name="name">
-        <br>
-        <label>Email:</label>
-        <input type="email" name="email">
-        <br>
-        <input type="submit" value="Submit">
-    </form>
-    <h2>Multimedia</h2>
-    <img src="https://cwh-full-next-space.fra1.cdn.digitaloceanspaces.com/tutorial/html-semantic-tags/semantic-tags.png" height="500px" alt="Sementic tags img"><br>
-    <video controls width="300">
-        <source src="https://youtu.be/HBqWsrqK89U?si=yWJMdSwN5zpJ4M78" type="video/mp4">
-    </video>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <span class="logo-main">La Belle</span>
+                    <span class="logo-sub">Cuisine</span>
+                </a>
+                <div class="michelin-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Michelin Star</span>
+                </div>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="#chef" class="nav-link">Chef</a></li>
+                    <li class="nav-item"><a href="#reservations" class="nav-link">Reservations</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span class="menu-icon"></span>
+                <span class="menu-icon"></span>
+                <span class="menu-icon"></span>
+            </button>
+
+            <!-- Mobile Navigation -->
+            <nav class="mobile-nav" id="mobileNav">
+                <ul class="mobile-nav-list">
+                    <li class="mobile-nav-item"><a href="#home" class="mobile-nav-link">Home</a></li>
+                    <li class="mobile-nav-item"><a href="#about" class="mobile-nav-link">About</a></li>
+                    <li class="mobile-nav-item"><a href="#menu" class="mobile-nav-link">Menu</a></li>
+                    <li class="mobile-nav-item"><a href="#chef" class="mobile-nav-link">Chef</a></li>
+                    <li class="mobile-nav-item"><a href="#reservations" class="mobile-nav-link">Reservations</a></li>
+                    <li class="mobile-nav-item"><a href="#contact" class="mobile-nav-link">Contact</a></li>
+                    <li class="mobile-nav-item">
+                        <a href="tel:+11234567890" class="phone-link">
+                            <i class="fas fa-phone"></i> +1 (123) 456-7890
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Exquisite French Cuisine</h1>
+                <p class="hero-subtitle">A Michelin-starred dining experience where tradition meets innovation</p>
+                <div class="hero-buttons">
+                    <a href="#reservations" class="btn btn-primary">
+                        <i class="fas fa-calendar-alt"></i> Book a Table
+                    </a>
+                    <a href="#menu" class="btn btn-secondary">
+                        <i class="fas fa-utensils"></i> View Menu
+                    </a>
+                </div>
+            </div>
+            <div class="hero-info">
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Tuesday - Sunday: 6PM - 11PM</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>123 Gourmet Avenue, Paris, France</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Story</h2>
+                <p class="section-subtitle">Established in 1995, a legacy of culinary excellence</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>A Journey of Flavors</h3>
+                    <p>La Belle Cuisine was founded by Chef Pierre Moreau with a vision to bring authentic French gastronomy to discerning palates. Over two decades, we've earned our Michelin star through unwavering commitment to quality and innovation.</p>
+                    <p>Our philosophy is simple: source the finest ingredients, respect traditional techniques, and create memorable dining experiences. Each dish tells a story of passion, precision, and culinary artistry.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Farm to Table</h4>
+                            <p>Daily deliveries from local producers</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-wine-glass-alt"></i>
+                            <h4>Sommelier Selection</h4>
+                            <p>500+ wines from renowned vineyards</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <h4>Award Winning</h4>
+                            <p>Michelin star since 2010</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-images">
+                    <div class="image-main">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Restaurant interior" loading="lazy">
+                    </div>
+                    <div class="image-secondary">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Chef preparing dish" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section-padding" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Seasonal tasting menus crafted by our culinary team</p>
+            </div>
+            
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="tasting">Tasting Menu</button>
+                <button class="menu-tab" data-category="a-la-carte">À La Carte</button>
+                <button class="menu-tab" data-category="wine">Wine Pairing</button>
+            </div>
+            
+            <div class="menu-content active" id="tasting-menu">
+                <div class="menu-category">
+                    <h3 class="category-title">Spring Tasting Menu <span class="price-tag">€185</span></h3>
+                    <p class="category-desc">7-course experience with optional wine pairing</p>
+                    
+                    <div class="menu-items">
+                        <!-- Menu Item 1 -->
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Foie Gras Terrine</h4>
+                                <span class="menu-price">Market Price</span>
+                            </div>
+                            <p class="menu-desc">With rhubarb compote, brioche toast, and Sauternes gelée</p>
+                            <span class="menu-allergy">Contains gluten, dairy</span>
+                        </div>
+                        
+                        <!-- Menu Item 2 -->
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Lobster Bisque</h4>
+                                <span class="menu-price"></span>
+                            </div>
+                            <p class="menu-desc">With cognac cream and chervil oil</p>
+                            <span class="menu-allergy">Contains shellfish, dairy</span>
+                        </div>
+                        
+                        <!-- Menu Item 3 -->
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Black Truffle Risotto</h4>
+                                <span class="menu-price"></span>
+                            </div>
+                            <p class="menu-desc">Carnaroli rice, Parmigiano-Reggiano, white truffle oil</p>
+                            <span class="menu-allergy">Contains dairy</span>
+                        </div>
+                        
+                        <!-- Menu Item 4 -->
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Dover Sole Meunière</h4>
+                                <span class="menu-price"></span>
+                            </div>
+                            <p class="menu-desc">With brown butter, capers, lemon, and parsley</p>
+                            <span class="menu-allergy">Contains fish, dairy</span>
+                        </div>
+                        
+                        <!-- Menu Item 5 -->
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Wagyu Beef Tenderloin</h4>
+                                <span class="menu-price"></span>
+                            </div>
+                            <p class="menu-desc">With potato purée, spring vegetables, and red wine reduction</p>
+                            <span class="menu-allergy"></span>
+                        </div>
+                        
+                        <!-- Menu Item 6 -->
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Selection of French Cheeses</h4>
+                                <span class="menu-price"></span>
+                            </div>
+                            <p class="menu-desc">With walnut bread, quince paste, and honeycomb</p>
+                            <span class="menu-allergy">Contains dairy, nuts</span>
+                        </div>
+                        
+                        <!-- Menu Item 7 -->
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Chocolate Soufflé</h4>
+                                <span class="menu-price"></span>
+                            </div>
+                            <p class="menu-desc">With Grand Marnier crème anglaise</p>
+                            <span class="menu-allergy">Contains dairy, eggs</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-note">
+                        <p><i class="fas fa-info-circle"></i> Please inform us of any dietary restrictions when making your reservation. Wine pairing available for €95.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-content" id="a-la-carte-menu">
+                <div class="menu-columns">
+                    <div class="menu-column">
+                        <h3 class="category-title">Starters</h3>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Escargots de Bourgogne</h4>
+                                <span class="menu-price">€32</span>
+                            </div>
+                            <p class="menu-desc">Snails with garlic-parsley butter</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>French Onion Soup</h4>
+                                <span class="menu-price">€24</span>
+                            </div>
+                            <p class="menu-desc">With Gruyère crouton</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-column">
+                        <h3 class="category-title">Main Courses</h3>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Duck Confit</h4>
+                                <span class="menu-price">€42</span>
+                            </div>
+                            <p class="menu-desc">With pommes sarladaises</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Bouillabaisse</h4>
+                                <span class="menu-price">€48</span>
+                            </div>
+                            <p class="menu-desc">Traditional Provençal fish stew</p>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-column">
+                        <h3 class="category-title">Desserts</h3>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Crème Brûlée</h4>
+                                <span class="menu-price">€18</span>
+                            </div>
+                            <p class="menu-desc">Vanilla bean custard with caramelized sugar</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Tarte Tatin</h4>
+                                <span class="menu-price">€22</span>
+                            </div>
+                            <p class="menu-desc">Caramelized apple tart with crème fraîche</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef Section -->
+    <section class="chef section-padding" id="chef">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Meet Our Chef</h2>
+                <p class="section-subtitle">The visionary behind our culinary creations</p>
+            </div>
+            
+            <div class="chef-profile">
+                <div class="chef-image">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Chef Pierre Moreau" loading="lazy">
+                    <div class="chef-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Michelin Star Chef</span>
+                    </div>
+                </div>
+                <div class="chef-details">
+                    <h3 class="chef-name">Pierre Moreau</h3>
+                    <p class="chef-title">Executive Chef & Proprietor</p>
+                    <p class="chef-bio">With over 30 years of culinary experience, Chef Pierre Moreau trained under legendary chefs in Paris before opening La Belle Cuisine in 1995. His philosophy combines respect for French culinary traditions with innovative techniques.</p>
+                    <div class="chef-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Great cooking is about following your instincts and respecting ingredients. Every dish should tell a story."</p>
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <div class="chef-achievements">
+                        <div class="achievement">
+                            <span class="achievement-number">3</span>
+                            <span class="achievement-text">International Awards</span>
+                        </div>
+                        <div class="achievement">
+                            <span class="achievement-number">2010</span>
+                            <span class="achievement-text">First Michelin Star</span>
+                        </div>
+                        <div class="achievement">
+                            <span class="achievement-number">25+</span>
+                            <span class="achievement-text">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section class="reservations section-padding" id="reservations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Make a Reservation</h2>
+                <p class="section-subtitle">Secure your table for an unforgettable dining experience</p>
+            </div>
+            
+            <div class="reservation-content">
+                <div class="reservation-form-container">
+                    <form class="reservation-form" id="reservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="you@example.com">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+1 (123) 456-7890">
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests *</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Select</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6 People</option>
+                                    <option value="7">7 People</option>
+                                    <option value="8">8 People</option>
+                                    <option value="9+">9+ People</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time *</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Select</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="21:30">9:30 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="special-requests">Special Requests</label>
+                            <textarea id="special-requests" name="special-requests" rows="3" placeholder="Dietary restrictions, celebrations, etc."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Confirm Reservation
+                        </button>
+                        
+                        <p class="form-note">* Required fields. You'll receive a confirmation email within 24 hours.</p>
+                    </form>
+                </div>
+                
+                <div class="reservation-info">
+                    <h3 class="info-title">Reservation Details</h3>
+                    <div class="info-card">
+                        <h4><i class="fas fa-clock"></i> Opening Hours</h4>
+                        <p>Tuesday - Sunday: 6:00 PM - 11:00 PM</p>
+                        <p>Monday: Closed</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4><i class="fas fa-phone"></i> Contact</h4>
+                        <p><strong>Reservations:</strong> +1 (123) 456-7890</p>
+                        <p><strong>Email:</strong> reservations@labellecuisine.com</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4><i class="fas fa-exclamation-circle"></i> Important Notes</h4>
+                        <ul>
+                            <li>Reservations recommended 2-4 weeks in advance</li>
+                            <li>24-hour cancellation policy</li>
+                            <li>Smart casual dress code required</li>
+                            <li>Special menus available for dietary restrictions</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4><i class="fas fa-credit-card"></i> Payment</h4>
+                        <p>We accept all major credit cards. A credit card is required to secure your reservation.</p>
+                        <div class="payment-icons">
+                            <i class="fab fa-cc-visa"></i>
+                            <i class="fab fa-cc-mastercard"></i>
+                            <i class="fab fa-cc-amex"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Address</h4>
+                            <p>123 Gourmet Avenue<br>Paris, France 75001</p>
+                            <a href="#" class="contact-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+1 (123) 456-7890</p>
+                            <p>For reservations only</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@labellecuisine.com</p>
+                            <p>General inquiries</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Hours</h4>
+                            <p><strong>Dinner:</strong> Tue-Sun, 6PM-11PM</p>
+                            <p><strong>Private Events:</strong> Available on request</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Interactive Map Location</p>
+                        <small>Replace with your actual map embed code</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-main">La Belle</span>
+                        <span class="logo-sub">Cuisine</span>
+                    </div>
+                    <p class="footer-description">A Michelin-starred French restaurant offering exceptional dining experiences since 1995.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#reservations">Reservations</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p>Subscribe for exclusive offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn-newsletter">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 La Belle Cuisine. All rights reserved.</p>
+                <p class="footer-credits">Website by Restaurant Marketing Group</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reservation Confirmation Modal -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 class="modal-title">Reservation Confirmed!</h3>
+            <p class="modal-text">Thank you for your reservation at La Belle Cuisine. You will receive a confirmation email shortly.</p>
+            <button class="btn btn-primary" id="modalOk">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
